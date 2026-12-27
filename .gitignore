@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+application-local.properties
+application-local.yml
+
+# Frontend build output
+.next/
+out/
+dist/
+
+# Backend build output (Java)
+target/
+build/
+*.class
+!gradle/wrapper/gradle-wrapper.jar
+
+# Logs
+*.log
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+.idea/
+*.iml
