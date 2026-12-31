@@ -1,43 +1,160 @@
+
 # HopOn ANITS
 
-A centralized web application for managing daily college bus transportation at ANITS.
+A campus transportation management platform designed for Anil Neerukonda Institute of Technology and Sciences (ANITS).
 
-## Project overview
+**Project ID:** TBI-26201374
+**Development Stage:** Week 2 — Frontend Implementation
 
-HopOn ANITS is a proposed campus transport system for Anil Neerukonda Institute of Technology and Sciences (ANITS). It aims to give students, faculty, drivers and transport administrators one place for allocations, trip information and transport updates. The project is in its initial planning stage (internship Week 1); no application features are built yet.
+## Project Overview
 
-## Main user roles
+HopOn ANITS aims to simplify campus transportation management by connecting students, faculty, bus drivers and transport administrators through a centralized platform.
 
-| Role | Main needs |
-|------|------------|
-| Student | View permanent bus and route, stops, trip information and notifications |
-| Faculty | View transport details and report planned absences or travel changes |
-| Driver | View assigned bus, route and passenger list; report delays or breakdowns |
-| Administrator | Manage users, buses, routes, stops, allocations and daily operations |
+The platform is intended to support bus allocations, route information, transportation announcements and communication.
 
-## Proposed technology stack
+## Week 2 Implementation
 
-- **Frontend:** Next.js (React), Tailwind CSS
-- **Backend:** Java, Spring Boot (proposed; pending PoC approval)
-- **Database:** PostgreSQL
-- **Authentication:** Spring Security with JWT
-- **AI:** Gemini API
-- **Deployment (proposed):** Vercel for the frontend; Render or another Java-compatible host for the backend
+The Week 2 milestone focuses on establishing the frontend application and implementing its initial user interface.
 
-## Initial feature list (planned)
+Completed work:
 
-- Role-based login for students, faculty, drivers and administrators
-- Permanent bus, route and stop details, plus transport notifications
-- Faculty absence and travel-change requests
-- Driver passenger lists and delay or breakdown reports
-- Administrator management of users, buses, routes, stops and allocations
-- Temporary replacement bus or passenger transfer during breakdowns, without changing permanent allocations
-- Gemini-powered assistant that answers from the application's own database and does not invent routes, buses, schedules or ETAs
+- Initialised a Next.js frontend using JavaScript and Tailwind CSS.
+- Created reusable Navbar, Hero, Card and Footer components.
+- Implemented four application routes.
+- Built the homepage using reusable components.
+- Implemented dashboard, about and login interfaces.
+- Applied a consistent navy, white and emerald visual theme.
+- Tested responsive behaviour using browser mobile emulation.
+- Created five Figma wireframes for the planned application experience.
 
-### Possible future enhancements
+## Technology Stack
 
-Live GPS tracking, online payments and route optimisation are outside the first version.
+### Frontend
+- Next.js 16.5.3
+- React
+- JavaScript
+- Tailwind CSS v4
+- Next.js App Router
 
-## Setup — coming soon
+### Planned Backend
+- Java
+- Spring Boot
+- PostgreSQL
 
-Installation and run instructions will be added once the frontend and backend are initialised.
+### Planned AI Integration
+- Gemini API
+
+## Application Architecture
+
+The frontend follows a component-based structure using the Next.js App Router.
+
+```text
+frontend/
+└── src/
+    ├── app/
+    │   ├── page.js
+    │   ├── layout.js
+    │   ├── globals.css
+    │   ├── about/
+    │   │   └── page.js
+    │   ├── dashboard/
+    │   │   └── page.js
+    │   └── login/
+    │       └── page.js
+    └── components/
+        ├── Navbar.js
+        ├── Hero.js
+        ├── Card.js
+        └── Footer.js
+```
+
+## Application Routes
+
+| Route | Description |
+|---|---|
+| `/` | Homepage and HopOn introduction |
+| `/dashboard` | Student transportation dashboard interface |
+| `/about` | Project information |
+| `/login` | Login interface placeholder |
+
+## Reusable Components
+
+- **Navbar:** Provides consistent application navigation.
+- **Hero:** Displays the homepage introduction and primary actions.
+- **Card:** Provides reusable feature and information cards.
+- **Footer:** Provides consistent footer content.
+
+## Running the Project Locally
+
+### Prerequisites
+
+- Node.js
+- npm
+- Git
+- Visual Studio Code (recommended)
+
+### Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/sumaiya-ds/hopon-anits.git
+cd hopon-anits/frontend
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Open:
+
+http://localhost:3000
+
+## Design Documentation
+
+Five Figma wireframes were prepared for:
+
+1. Home
+2. Transportation Dashboard
+3. Route Details
+4. Login
+5. AI Transport Assistant
+
+The wireframes represent the planned user interface and design direction.
+
+## Current Limitations
+
+The current milestone is a frontend implementation.
+
+- Backend services are not yet integrated.
+- Authentication is not functional.
+- Bus allocations and route information are placeholder interface content.
+- AI assistant functionality is not yet connected to Gemini.
+- Database integration is pending.
+
+## Future Development
+
+Planned development includes:
+
+- Spring Boot REST API integration.
+- PostgreSQL database implementation.
+- Role-based authentication and authorisation.
+- Bus, route and passenger allocation management.
+- Driver transportation updates.
+- Gemini-powered transport assistance.
+
+## Repository
+
+GitHub: https://github.com/sumaiya-ds/hopon-anits
+
+**Project:** HopOn ANITS
+**Project ID:** TBI-26201374
+**Institution:** Anil Neerukonda Institute of Technology and Sciences
